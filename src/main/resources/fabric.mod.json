@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "pablclient",
+  "version": "1.0.0",
+  "name": "_pabl client",
+  "description": "A custom client-side mod with HUD, animations, and customization options.",
+  "authors": [
+    "_pabl"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com",
+    "sources": "https://github.com"
+  },
+  "license": "MIT",
+  "icon": "assets/pablclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pabl.client.PablClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "key.pablclient.open_settings": "Open _pabl client Settings",
+  "category.pablclient.general": "_pabl client",
+
+  "screen.pablclient.settings": "_pabl client Settings",
+  "screen.pablclient.hud": "HUD Settings",
+  "screen.pablclient.visuals": "Visual Settings",
+  "screen.pablclient.animations": "Animation Settings",
+
+  "option.pablclient.enabled": "Enabled",
+  "option.pablclient.disabled": "Disabled",
+
+  "option.pablclient.fps_display": "FPS Display",
+  "option.pablclient.fps_display.desc": "Show FPS counter on screen",
+
+  "option.pablclient.cps_display": "CPS Display",
+  "option.pablclient.cps_display.desc": "Show clicks per second",
+
+  "option.pablclient.keystrokes": "Keystrokes",
+  "option.pablclient.keystrokes.desc": "Show WASD and space keys on screen",
+
+  "option.pablclient.coordinates": "Coordinates",
+  "option.pablclient.coordinates.desc": "Show XYZ position",
+
+  "option.pablclient.armor_status": "Armor Status",
+  "option.pablclient.armor_status.desc": "Show armor durability",
+
+  "option.pablclient.click_animation": "Click Animation",
+  "option.pablclient.click_animation.desc": "Show animation when clicking",
+
+  "option.pablclient.remove_particles": "Remove Particles",
+  "option.pablclient.remove_particles.desc": "Hide all particle effects",
+
+  "option.pablclient.totem_animation": "Totem Animation",
+  "option.pablclient.totem_animation.desc": "Show totem pop animation",
+
+  "option.pablclient.small_totem": "Small Totem",
+  "option.pablclient.small_totem.desc": "Make totem smaller in hand",
+
+  "option.pablclient.small_shield": "Small Shield",
+  "option.pablclient.small_shield.desc": "Make shield smaller in hand",
+
+  "option.pablclient.hud_color": "HUD Color",
+  "option.pablclient.hud_color.desc": "Color of HUD elements",
+
+  "option.pablclient.gray": "Gray",
+  "option.pablclient.dark_gray": "Dark Gray",
+  "option.pablclient.light_gray": "Light Gray",
+
+  "button.pablclient.done": "Done",
+  "button.pablclient.reset": "Reset to Defaults",
+
+  "message.pablclient.welcome": "Welcome to _pabl client!",
+  "message.pablclient.press_key": "Press RIGHT SHIFT to open settings"
+}
